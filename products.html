@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Garuda Trakindo - Solusi Tepat untuk Kebutuhan Angkutan Berat Anda
+    </title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <!-- icon -->
+    <link rel="icon" href="img/icon.svg" type="image/svg+xml" />
+  </head>
+  <body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg fixed w-full top-0 z-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between h-16">
+          <div class="flex items-center">
+            <a href="index.html" class="flex items-center">
+              <img src="img/logo1.png" alt="logo" class="w-24 h-auto mr-2" />
+
+              <!-- Desktop version -->
+              <div class="flex flex-col justify-center hidden md:flex">
+                <h1 class="text-2xl font-bold text-blue-600 leading-none -mb-1">
+                  Garuda
+                </h1>
+                <h1 class="text-2xl font-bold text-blue-600 leading-none">
+                  Trakindo
+                </h1>
+              </div>
+
+              <!-- Mobile version -->
+              <div class="flex flex-col justify-center md:hidden">
+                <h1 class="text-lg font-bold text-blue-600 leading-none mb-0">
+                  Garuda
+                </h1>
+                <h1 class="text-lg font-bold text-blue-600 leading-none">
+                  Trakindo
+                </h1>
+              </div>
+            </a>
+          </div>
+          <div class="hidden md:flex items-center space-x-8">
+            <a
+              href="index.html"
+              class="text-gray-700 hover:text-blue-600 transition"
+              >Home</a
+            >
+            <a
+              href="about.html"
+              class="text-gray-700 hover:text-blue-600 transition"
+              >About</a
+            >
+            <a href="products.html" class="text-blue-600 font-medium"
+              >Products</a
+            >
+            <a
+              href="contact.html"
+              class="text-gray-700 hover:text-blue-600 transition"
+              >Contact</a
+            >
+          </div>
+          <div class="md:hidden flex items-center">
+            <button id="mobile-menu-btn" class="text-gray-700">
+              <i class="fas fa-bars text-xl"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+      <!-- Mobile Menu -->
+      <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+        <div class="px-2 pt-2 pb-3 space-y-1">
+          <a
+            href="index.html"
+            class="block px-3 py-2 text-gray-700 hover:text-blue-600"
+            >Home</a
+          >
+          <a
+            href="about.html"
+            class="block px-3 py-2 text-gray-700 hover:text-blue-600"
+            >About</a
+          >
+          <a
+            href="products.html"
+            class="block px-3 py-2 text-blue-600 font-medium"
+            >Products</a
+          >
+          <a
+            href="contact.html"
+            class="block px-3 py-2 text-gray-700 hover:text-blue-600"
+            >Contact</a
+          >
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section
+      class="bg-gradient-to-r from-blue-600 to-blue-800 text-white pt-20"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+        <div class="text-center">
+          <h1 class="text-4xl md:text-6xl font-bold mb-6">Produk Kami</h1>
+          <p class="text-xl text-blue-100 max-w-3xl mx-auto">
+            Koleksi lengkap ban berkualitas tinggi untuk berbagai kebutuhan
+            industri dan komersial
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Categories -->
+    <section class="py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Ban Forklift -->
+        <div class="mb-20">
+          <div class="text-center mb-12">
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+              Tronton
+            </h2>
+            <p class="text-xl text-gray-600">
+              Solusi Tepat untuk Kebutuhan Angkutan Berat Anda dengan berbagai
+              kapasitas
+            </p>
+          </div>
+          <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div
+              class="bg-white rounded-lg shadow-lg overflow-hidden border hover:shadow-xl transition"
+            >
+              <div
+                class="h-48 bg-gradient-to-br from-blue-500 to-blue-600 flex items-center justify-center"
+              >
+                <!-- <i class="fas fa-pallet text-6xl text-white"></i> -->
+                <img
+                  src="img/tronton-20.png"
+                  alt="Truk Tronton 20 Ton"
+                  class="h-30 w-30 object-contain"
+                />
+              </div>
+              <div class="p-6">
+                <h3 class="text-xl font-bold mb-2">Tronton Bak - 20 Ton</h3>
+                <p class="text-gray-600 mb-4 text-justify">
+                  Untuk membawa barang berat atau dalam jumlah besar, seperti
+                  besi, semen, alat berat atau produk manufaktur.
+                </p>
+                <div class="flex justify-between items-center">
+                  <a
+                    href="contact.html"
+                    class="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700 transition"
+                  >
+                    Tanya Harga
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div
+              class="bg-white rounded-lg shadow-lg overflow-hidden border hover:shadow-xl transition"
+            >
+              <div
+                class="h-48 bg-gradient-to-br from-blue-500 to-blue-600 flex items-center justify-center"
+              >
+                <!-- <i class="fas fa-pallet text-6xl text-white"></i> -->
+                <img
+                  src="img/wingbox.png"
+                  alt="Truk Tronton Wingbox"
+                  class="h-30 w-30 object-contain"
+                />
+              </div>
+              <div class="p-6">
+                <h3 class="text-xl font-bold mb-2">Tronton Wingbox - 22 Ton</h3>
+                <p class="text-gray-600 mb-4 text-justify">
+                  Untuk membawa barang dalam jumlah besar. Dengan desain pintu
+                  yang berada di samping mempercepat proses muat dan bongkar
+                  barang.
+                </p>
+                <div class="flex justify-between items-center">
+                  <a
+                    href="contact.html"
+                    class="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700 transition"
+                  >
+                    Tanya Harga
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div
+              class="bg-white rounded-lg shadow-lg overflow-hidden border hover:shadow-xl transition"
+            >
+              <div
+                class="h-48 bg-gradient-to-br from-blue-500 to-blue-600 flex items-center justify-center"
+              >
+                <!-- <i class="fas fa-pallet text-6xl text-white"></i> -->
+                <img
+                  src="img/box.png"
+                  alt="Truk Tronton Box"
+                  class="h-30 w-30 object-contain"
+                />
+              </div>
+              <div class="p-6">
+                <h3 class="text-xl font-bold mb-2">Tronton Box - 20 Ton</h3>
+                <p class="text-gray-600 mb-4 text-justify">
+                  Untuk mengangkut barang dengan skala besar, dengan
+                  perlindungan maximal.
+                </p>
+                <div class="flex justify-between items-center">
+                  <a
+                    href="contact.html"
+                    class="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700 transition"
+                  >
+                    Tanya Harga
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Ban Dump Truck -->
+        <div class="mb-20">
+          <div class="text-center mb-12">
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+              Truk Lainnya
+            </h2>
+            <p class="text-xl text-gray-600">
+              Solusi Tepat untuk Kebutuhan Angkutan Berat Anda dengan berbagai
+              kapasitas
+            </p>
+          </div>
+          <div class="grid md:grid-cols-2 lg:grid-cols-2 gap-8">
+            <div
+              class="bg-white rounded-lg shadow-lg overflow-hidden border hover:shadow-xl transition"
+            >
+              <div
+                class="h-48 bg-gradient-to-br from-green-500 to-green-600 flex items-center justify-center"
+              >
+                <!-- <i class="fas fa-truck-monster text-6xl text-white"></i> -->
+                <img
+                  src="img/engkel.png"
+                  alt="Truk Engkel 5 Ton"
+                  class="h-full w-full object-contain"
+                />
+              </div>
+              <div class="p-6">
+                <h3 class="text-xl font-bold mb-2">Truk Engkel - 5 Ton</h3>
+                <p class="text-gray-600 mb-4 text-justify">
+                  Untuk pengiriman alat industry ringan, Produk ritel dalam
+                  jumlah sedang, atau logistic antar kota.
+                </p>
+                <div class="flex justify-between items-center">
+                  <a
+                    href="contact.html"
+                    class="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700 transition"
+                  >
+                    Tanya Harga
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div
+              class="bg-white rounded-lg shadow-lg overflow-hidden border hover:shadow-xl transition"
+            >
+              <div
+                class="h-48 bg-gradient-to-br from-green-500 to-green-600 flex items-center justify-center"
+              >
+                <!-- <i class="fas fa-truck-monster text-6xl text-white"></i> -->
+                <img
+                  src="img/trailer1 (2).png"
+                  alt="Truk Trailer 60 Ton"
+                  class="h-full w-full object-contain"
+                />
+              </div>
+              <div class="p-6">
+                <h3 class="text-xl font-bold mb-2">Truk Trailer - 60 Ton</h3>
+                <p class="text-gray-600 mb-4 text-justify">
+                  Untuk angkutan container export – import. Muatan proyek
+                  khusus/infrastruktur, pengankutan alat berat dan distribusi
+                  barang industry volume besar
+                </p>
+                <div class="flex justify-between items-center">
+                  <a
+                    href="contact.html"
+                    class="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700 transition"
+                  >
+                    Tanya Harga
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-blue-600 text-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h2 class="text-3xl md:text-4xl font-bold mb-4">
+          Butuh Konsultasi Produk?
+        </h2>
+        <p class="text-xl mb-8 text-blue-100">
+          Tim ahli kami siap membantu Anda memilih ban yang tepat untuk
+          kebutuhan spesifik Anda
+        </p>
+        <a
+          href="contact.html"
+          class="bg-white text-blue-600 px-8 py-3 rounded-lg font-semibold hover:bg-gray-100 transition inline-block"
+        >
+          Konsultasi Gratis
+        </a>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid md:grid-cols-4 gap-8">
+          <div>
+            <h3 class="text-2xl font-bold mb-4">Garuda Trakindo</h3>
+            <p class="text-gray-400 mb-4">
+              Solusi Tepat untuk Kebutuhan Angkutan Berat Anda
+            </p>
+          </div>
+          <div>
+            <h4 class="text-lg font-semibold mb-4">Menu</h4>
+            <ul class="space-y-2">
+              <li>
+                <a href="index.html" class="text-gray-400 hover:text-white"
+                  >Home</a
+                >
+              </li>
+              <li>
+                <a href="about.html" class="text-gray-400 hover:text-white"
+                  >About</a
+                >
+              </li>
+              <li>
+                <a href="products.html" class="text-gray-400 hover:text-white"
+                  >Products</a
+                >
+              </li>
+              <li>
+                <a href="contact.html" class="text-gray-400 hover:text-white"
+                  >Contact</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="text-lg font-semibold mb-4">Produk</h4>
+            <ul class="space-y-2">
+              <li>
+                <a href="products.html" class="text-gray-400 hover:text-white"
+                  >Truk Engkel</a
+                >
+              </li>
+              <li>
+                <a href="products.html" class="text-gray-400 hover:text-white"
+                  >Truk Tronton Bak</a
+                >
+              </li>
+              <li>
+                <a href="products.html" class="text-gray-400 hover:text-white"
+                  >Truk Tronton Box</a
+                >
+              </li>
+              <li>
+                <a href="products.html" class="text-gray-400 hover:text-white"
+                  >Truk Tronton WingBox</a
+                >
+              </li>
+              <li>
+                <a href="products.html" class="text-gray-400 hover:text-white"
+                  >Truk Trailer</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="text-lg font-semibold mb-4">Kontak</h4>
+            <ul class="space-y-2 text-gray-400">
+              <li>
+                <i class="fas fa-map-marker-alt mr-2"></i>Jl. Merdeka, Pemaluan,
+                Kec. Sepaku, Kabupaten Penajam Paser Utara, Kalimantan Timur
+                76147
+              </li>
+              <li><i class="fas fa-phone mr-2"></i>+62 812-2506-0394</li>
+              <li>
+                <i class="fas fa-envelope mr-2"></i
+                >rentalgarudatrukindo@gmail.com
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div
+          class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400"
+        >
+          <p>&copy; 2025 Garuda Trakindo. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Mobile menu toggle
+      const mobileMenuBtn = document.getElementById("mobile-menu-btn");
+      const mobileMenu = document.getElementById("mobile-menu");
+
+      mobileMenuBtn.addEventListener("click", () => {
+        mobileMenu.classList.toggle("hidden");
+      });
+    </script>
+  </body>
+</html>
